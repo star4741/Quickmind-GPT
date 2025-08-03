@@ -1,0 +1,1 @@
+# Quickmind-GPT
